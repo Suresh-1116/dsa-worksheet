@@ -4,12 +4,20 @@ import java.util.Arrays;
 
 public class SecondLargestElementInArray {
     public static int secondLargestElementInArrayBruteForce(int[] arr){
+        int n = arr.length;
         Arrays.sort(arr);
-        return arr[arr.length - 2];
+        int largest = arr[n - 1];
+        int secondLargest = Integer.MIN_VALUE;
 
-        //This will find the second largest element but will fails if the largest is duplicated 
-        // works if all the elements are distinct!
-        //TIME COMPLEXITY: O(NlogN) (because of sorting)
+        for(int i = n - 2; i >= 0; i++){
+            if(arr[i] != largest){
+                secondLargest = arr[i];
+                break;
+            }
+        }
+        return secondLargest;
+
+        //TIME COMPLEXITY: O(NlogN)  + O(N) (NlogN because of sorting and N for worst case)
         //SPACE COMPLEXITY: O(1) (Extra Spcae without inclusion of input array space)
     }
 
@@ -58,3 +66,6 @@ public class SecondLargestElementInArray {
         //SPACE COMPLEXITY: O(1) (Extra Spcae without inclusion of input array space)
     }
 }
+
+
+//SIMILIARLY DO FIND THE SECOND SMALLEST ELEMENT IN THE ARRAY!

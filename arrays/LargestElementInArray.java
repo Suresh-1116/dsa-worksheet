@@ -8,7 +8,6 @@ public class LargestElementInArray {
         int n = arr.length;
         return arr[n - 1];
 
-        //This will find the largest element but will fails if the largest is duplicated!
         //TIME COMPLEXITY: O(NlogN) (because of sorting)
         //SPACE COMPLEXITY: O(1) (Extra Spcae without inclusion of input array space)
     }
