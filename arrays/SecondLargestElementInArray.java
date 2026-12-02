@@ -33,7 +33,7 @@ public class SecondLargestElementInArray {
         }
 
         for(int i = 0; i < n; i++){
-            if(arr[i] > secondLargest &&arr[i] != largest){
+            if(arr[i] > secondLargest && arr[i] != largest){
                 secondLargest = arr[i];
             }
         }
