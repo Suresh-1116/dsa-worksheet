@@ -15,9 +15,9 @@ public class LargestElementInArray {
     public static int largetElementInArrayOptimal(int[] arr){
         int n = arr.length;
         
-        int largest = Integer.MIN_VALUE;
+        int largest = arr[0];
 
-        for(int i = 0; i < n; i++){
+        for(int i = 1; i < n; i++){
             if(arr[i] > largest){
                 largest = arr[i];
             }
@@ -28,3 +28,5 @@ public class LargestElementInArray {
         //SPACE COMPLEXITY: O(1) (Extra Spcae without inclusion of input array space)
     }
 }
+
+//SIMILIARLY WE CAN DO FIND THE SMALLEST ELEMENT IN THE ARRAY
